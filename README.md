@@ -11,7 +11,7 @@
 .
 ├── README.md
 ├── 보고서.pdf
-│   └── sr_direct_mlp.ipynb # 추가 실험: SR 직접 최적화 MLP (이유림)
+├── sr_direct_mlp.ipynb # 추가 실험: SR 직접 최적화 MLP (이유림)
 ├── 발표자료.pdf
 ├── Final_Code(Preprocessing, XGBoost).ipynb
 ├── preprocessing.ipynb

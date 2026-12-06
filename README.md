@@ -101,3 +101,14 @@
   - High Cardinality 범주형 변수 추가 활용(직업)
   - 불균형 대응(비용민감 학습, calibration 계열) 고도화
   - Sharpe 직접 목적함수 연구(전역 지표의 안정적 근사)
+ 
+---
+---
+
+## 추가 실험: SR 직접 최적화 MLP (담당: 이유림)
+- 팀 최종 구조(분류 → threshold 조정)와 별도로, **Sharpe Ratio를 손실함수로 직접 최대화**하는 PyTorch MLP를 구현
+- 발표에는 「추후 발전 방향」으로 포함, 최종 보고서의 모델 비교에는 미포함
+- Loss = −SR(초과수익 기준) + λ · FN 페널티, BCE 워밍업 5 epoch
+- 결과: test SR **0.2077** (단일 실행, threshold 0.44) → 팀 최종 모델(XGBoost 0.2016)과 비슷한 수준
+- 한계: threshold와 조기 종료를 같은 test set으로 선택해 낙관적일 수 있음
+- 노트북: [`sr_direct_mlp.ipynb`](sr_direct_mlp.ipynb)
